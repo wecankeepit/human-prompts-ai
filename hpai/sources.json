@@ -1,0 +1,20 @@
+{
+  "note": "Where each harness keeps its records. {home} is the user's home folder. {appdata} is the app settings folder: ~/Library/Application Support on a Mac, %APPDATA% on Windows, ~/.config on Linux. {localappdata} is %LOCALAPPDATA% on Windows and the same as {appdata} elsewhere. Paths may use * and **. A path that matches nothing is reported, not treated as an error.",
+  "exclude": [".credentials.json", "credentials.json", "auth.json", "oauth_creds.json", ".env", "*.pem", "*.key"],
+  "excludePaths": ["{home}/.hermes-tests"],
+  "removeLogins": [
+    { "file": "opencode.db", "table": "credential", "where": "1" },
+    { "file": "state.vscdb*", "table": "ItemTable", "where": "key LIKE 'cursorAuth/%' OR key LIKE 'secret://%'" }
+  ],
+  "sources": [
+    { "id": "claude-code", "paths": ["{home}/.claude/projects", "{home}/.claude/history.jsonl", "{home}/.claude/uploads"] },
+    { "id": "claude-code-desktop-index", "paths": ["{appdata}/Claude/claude-code-sessions", "{localappdata}/Claude-Data/*/claude-code-sessions"] },
+    { "id": "claude-cowork", "paths": ["{appdata}/Claude/local-agent-mode-sessions", "{localappdata}/Claude-Data/*/local-agent-mode-sessions"] },
+    { "id": "codex", "paths": ["{home}/.codex/sessions", "{home}/.codex/archived_sessions", "{home}/.codex/session_index.jsonl", "{home}/.codex/state_*.sqlite", "{home}/.codex/thread_history_*.sqlite", "{home}/.codex/turn_metadata_*.sqlite", "{home}/.codex/sqlite/codex.db", "{home}/.codex/attachments"] },
+    { "id": "cursor", "paths": ["{appdata}/Cursor/User/globalStorage/state.vscdb*", "{appdata}/Cursor/User/workspaceStorage/*/state.vscdb*", "{appdata}/Cursor/User/workspaceStorage/*/workspace.json", "{home}/.cursor/projects/*/agent-transcripts"] },
+    { "id": "gemini-cli", "paths": ["{home}/.gemini/tmp/*/logs.json", "{home}/.gemini/tmp/*/chats"] },
+    { "id": "antigravity", "paths": ["{home}/.gemini/antigravity*/conversations", "{home}/.gemini/antigravity*/conversation_summaries.db", "{home}/.gemini/antigravity*/brain/*/.system_generated/logs/transcript_full.jsonl"] },
+    { "id": "hermes", "paths": ["{home}/.hermes*/state.db", "{home}/.hermes*/sessions", "{home}/.hermes*/composer-pastes"] },
+    { "id": "opencode", "paths": ["{home}/.local/share/opencode/opencode.db"] }
+  ]
+}

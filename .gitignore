@@ -1,0 +1,13 @@
+# Prompts, transcripts and databases never go in this repository.
+*.jsonl
+*.zst
+*.pb
+*.db
+*.db-*
+*.vscdb
+*.vscdb-*
+snapshots/
+.env
+__pycache__/
+.venv/
+.DS_Store

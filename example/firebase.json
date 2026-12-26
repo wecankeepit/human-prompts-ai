@@ -1,0 +1,22 @@
+{
+  "hosting": {
+    "public": "dist",
+    "ignore": ["**/.*"],
+    "rewrites": [{ "source": "/or/**", "function": { "functionId": "humanPromptsBox", "region": "us-central1" } }],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://upload.wikimedia.org https://thumb.wikimedia.org; connect-src 'self' https://us-central1-YOUR_PROJECT.cloudfunctions.net https://openrouter.ai; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+          },
+          { "key": "X-Content-Type-Options", "value": "nosniff" },
+          { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+          { "key": "Cache-Control", "value": "public, max-age=300" }
+        ]
+      }
+    ]
+  },
+  "functions": [{ "source": "functions", "codebase": "human-prompts-ai", "runtime": "nodejs22", "ignore": ["node_modules", ".git"] }]
+}

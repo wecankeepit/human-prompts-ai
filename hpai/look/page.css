@@ -1,0 +1,59 @@
+/* The person's words are set large, as text to read. What machines wrote is small and even, as from a printer. */
+:root {
+  color-scheme: light dark;
+  --bg: #f7f9fb; --ink: #17222e; --dim: #5a6876; --line: #d5dde5; --field: #fff; --person: #1b4fd1; --machine: #9aa7b4;
+  --words: ui-serif, "Iowan Old Style", Charter, "Bitstream Charter", Georgia, serif;
+  --even: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #10161d; --ink: #e6edf4; --dim: #97a6b5; --line: #2a3541; --field: #18212b; --person: #8fb0ff; --machine: #5f6f7f; }
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 860px; padding: 40px 20px 64px; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, sans-serif; }
+h1 { margin: 0; font: 600 34px/1.15 var(--words); letter-spacing: -.01em; text-wrap: balance; }
+header p { margin: 10px 0 0; max-width: 62ch; }
+#about { color: var(--dim); font-size: 14px; }
+#about:empty { display: none; }
+#about a { color: var(--person); }
+
+#months { display: flex; align-items: flex-end; gap: 3px; margin: 32px 0 20px; overflow-x: auto; border-bottom: 1px solid var(--line); }
+#months button { flex: 1 0 26px; display: flex; flex-direction: column; justify-content: flex-end; height: 116px; padding: 0; border: 0; background: none; color: var(--dim); font: inherit; font-size: 12px; cursor: pointer; }
+#months i { display: block; margin: 0 2px; }
+#months .machine { background: var(--machine); margin-bottom: 1px; }
+#months .person { background: var(--person); }
+#months span { padding: 5px 0 6px; white-space: nowrap; }
+#months button:hover span { color: var(--ink); text-decoration: underline; }
+#months button:disabled { cursor: default; }
+#months button:disabled span { opacity: .55; text-decoration: none; }
+
+#find { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+#find input[type=search], #find select { height: 40px; padding: 0 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--field); color: var(--ink); font: inherit; font-size: 16px; }
+#words { flex: 1 1 200px; min-width: 0; }
+#find select { max-width: 46%; }
+#others { display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 4px; font-size: 14px; cursor: pointer; }
+#others input { width: 18px; height: 18px; margin: 0; accent-color: var(--person); }
+:focus-visible { outline: 2px solid var(--person); outline-offset: 2px; }
+#count { margin: 14px 0 0; color: var(--dim); font-size: 14px; }
+
+h2 { margin: 40px 0 4px; font: 600 20px/1.3 var(--words); scroll-margin-top: 12px; }
+.chat { padding: 16px 0 6px; border-top: 1px solid var(--line); }
+.chat h3 { display: flex; flex-wrap: wrap; gap: 0 10px; margin: 0 0 6px; font-size: 13px; font-weight: 400; color: var(--dim); }
+.chat h3 b { color: var(--ink); font-weight: 600; }
+.prompt summary { display: grid; grid-template-columns: 52px 1fr; padding: 6px 0; cursor: pointer; list-style: none; }
+.prompt summary::-webkit-details-marker { display: none; }
+.prompt time { padding-top: 4px; color: var(--dim); font-size: 13px; font-variant-numeric: tabular-nums; }
+.prompt p { margin: 0; font: 19px/1.45 var(--words); white-space: pre-wrap; overflow-wrap: anywhere; }
+.prompt summary:hover p { color: var(--person); }
+.prompt.machine p { color: var(--dim); font: 13px/1.6 var(--even); padding-top: 2px; }
+.prompt.machine .why { display: block; font-family: system-ui, sans-serif; color: var(--ink); }
+.prompt dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 14px; margin: 2px 0 14px 52px; padding: 10px 0 0; border-top: 1px dashed var(--line); font-size: 13px; }
+.prompt dt { color: var(--dim); }
+.prompt dd { margin: 0; overflow-wrap: anywhere; }
+.prompt dd pre { margin: 0; max-height: 240px; overflow: auto; white-space: pre-wrap; font: 12px/1.5 var(--even); }
+mark { background: #ffe08a; color: #17222e; }
+#more { display: block; margin: 28px auto; height: 44px; padding: 0 20px; border: 1px solid var(--line); border-radius: 6px; background: var(--field); color: var(--ink); font: inherit; cursor: pointer; }
+@media (max-width: 560px) {
+  body { padding-top: 24px; } h1 { font-size: 28px; }
+  #months button { height: 92px; } #words { flex-basis: 100%; } #find select { flex: 1 1 40%; max-width: none; min-width: 0; }
+  .prompt summary { grid-template-columns: 46px 1fr; } .prompt p { font-size: 18px; } .prompt dl { margin-left: 0; }
+}
