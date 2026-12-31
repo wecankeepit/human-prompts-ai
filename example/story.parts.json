@@ -1,0 +1,15 @@
+{
+  "parts": {
+    "title": { "at": "h1", "side": "after", "name": "human-prompts-ai", "whole": true },
+    "prompt-box": { "at": "wikiware-box .spot", "side": "after", "name": "the box at the bottom", "control": true, "corner": false },
+    "sum": { "at": "#sum", "side": "after", "name": "the sum" },
+    "months": { "at": "#months", "name": "the months" },
+    "search": { "at": "#words", "name": "the search" },
+    "machines": { "at": "#others", "side": "after", "name": "telling people from machines" },
+    "list": { "at": "#count", "side": "after", "name": "the list" },
+    "example": { "at": "#about", "side": "after", "name": "the example" },
+    "readers": { "name": "the readers, one for each program" },
+    "privacy": { "name": "what stays private" },
+    "cost": { "name": "what it costs" }
+  }
+}

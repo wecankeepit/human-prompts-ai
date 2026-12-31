@@ -1,0 +1,138 @@
+[
+ {
+  "id": "a001",
+  "date": "2026-09-07",
+  "subject": "human",
+  "text": "The human wants a complete record of everything that they have ever typed to an AI, and of whatever they will still type. It is needed because these words get lost. They lie scattered over many programs, and are buried there under the much longer answers.",
+  "about": [
+   {
+    "project": true
+   },
+   {
+    "part": "title"
+   }
+  ]
+ },
+ {
+  "id": "a002",
+  "date": "2026-09-07",
+  "subject": "human",
+  "text": "What belongs to such a prompt? First of all, there are the words that a person has written in order to get an answer. Whatever was only pasted in as background is something else and is kept apart, and so are attached files. Added to this are the time, the program and the model.",
+  "about": [
+   {
+    "part": "machines"
+   },
+   {
+    "part": "list"
+   }
+  ]
+ },
+ {
+  "id": "a003",
+  "date": "2026-09-16",
+  "subject": "human",
+  "text": "What have the programs on a computer already recorded, without anybody having asked them to? They want a systematic way of finding out.",
+  "about": [
+   {
+    "part": "readers"
+   }
+  ]
+ },
+ {
+  "id": "a004",
+  "date": "2026-09-17",
+  "subject": "human",
+  "text": "Before anything is built they would like to know exactly what is written down about each prompt, and to see it in a few real examples.",
+  "about": [
+   {
+    "part": "readers"
+   }
+  ]
+ },
+ {
+  "id": "a005",
+  "date": "2026-09-18",
+  "subject": "human",
+  "text": "Would each prompt have to pass through a language model for this? They agree that plain rules should do the work at first, without any AI.",
+  "about": [
+   {
+    "part": "machines"
+   },
+   {
+    "part": "readers"
+   }
+  ]
+ },
+ {
+  "id": "a006",
+  "date": "2026-09-18",
+  "subject": "human",
+  "text": "While looking through the examples, they stumble over fields that only ever say that something is unknown. What is the point of these? Only what at least one of the programs really records should be there.",
+  "about": [
+   {
+    "part": "readers"
+   }
+  ]
+ },
+ {
+  "id": "a007",
+  "date": "2026-09-18",
+  "subject": "human",
+  "text": "What they do miss is the conversation to which a prompt belongs, with its title.",
+  "about": [
+   {
+    "part": "list"
+   }
+  ]
+ },
+ {
+  "id": "a008",
+  "date": "2026-09-18",
+  "subject": "human",
+  "text": "The words should be taken from the place where they were first written down, and not from copies that were made later. A copy counts only if it holds something that is found nowhere else.",
+  "about": [
+   {
+    "part": "readers"
+   }
+  ]
+ },
+ {
+  "id": "a009",
+  "date": "2026-09-19",
+  "subject": "human",
+  "text": "One program after another gets a reader of its own. For some of them it takes extra work to find out which model was asked.",
+  "about": [
+   {
+    "part": "readers"
+   }
+  ]
+ },
+ {
+  "id": "a010",
+  "date": "2026-12-26",
+  "subject": "human",
+  "text": "Does this belong to a larger project that gathers all kinds of personal records, or can it stand alone? The human raises the question, and it becomes a project of its own.",
+  "about": [
+   {
+    "project": true
+   },
+   {
+    "part": "privacy"
+   }
+  ]
+ },
+ {
+  "id": "a011",
+  "date": "2026-12-26",
+  "subject": "human",
+  "text": "Prompts are private, so what is published is only the program. The page that anybody can try is filled with the prompts of an invented person.",
+  "about": [
+   {
+    "part": "privacy"
+   },
+   {
+    "part": "example"
+   }
+  ]
+ }
+]
